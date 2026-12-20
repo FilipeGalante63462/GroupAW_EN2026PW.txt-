@@ -1,0 +1,10 @@
+Which factors influence the the growth and germination of bean plants?
+Understand what factors have a bigger influence on the growth of bean plants.
+Carolina Gomes n63424, Filipe Galante n63462, João Gomes n63554, Rafaela Pereira n63487
+09/11, 16/11, 23/11, 30/11, 07/12
+nr, fert, bean, wat (mL), hei2, hei3, hei4, hei5, hei6
+Y response (continuous): height (in mm)
+X1 (binary): use of compost
+X2 (categorical): type of bean
+X3 (continuous): volume of water (in mL)
+600
